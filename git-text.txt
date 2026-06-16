@@ -1,0 +1,8 @@
+repository
+clone
+stage
+commit
+branch
+merge
+pull
+push
